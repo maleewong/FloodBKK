@@ -1,0 +1,4 @@
+﻿run,code_version,host,bma_fetched_utc,canal_ok,canal_n,road_ok,road_n,rain_ok,rain_n,rain_forecast_fetched,forecast_total_mm,extreme_total_mm,plan_v,pump_avail_default,lambda_inner_west,lambda_north,lambda_east,run_seconds
+2026-12-07 13:00,476a12f71c,xk39prj2z,2026-12-07T05:55:57.000Z,310,311,252,252,127,130,2026-12-07T05:56:15.000Z,2.0,6.1,0.5,0.85,8.3,8.3,1.5,272
+2026-12-07 17:24,56845bd440,xk39prj2z,2026-12-07T10:20:39.000Z,310,311,252,252,127,130,2026-12-07T10:21:17.000Z,1.9,5.6,0.5,0.85,8.3,8.3,1.6,264
+2026-12-07 23:29,56845bd440,xk39prj2z,2026-12-07T16:20:45.000Z,310,311,252,252,127,130,2026-12-07T16:21:24.000Z,2.1,6.2,0.5,0.85,8.3,8.3,1.6,533
